@@ -4,8 +4,8 @@
 
  **`Sales Director at Ecomp Jr`** | **`Marketing Director at Feira Nômade`**
 
- Computer Engineering student at UEFS, where I was a Data Structures monitor for 2 years and a tutor for the mobile development course with Flutter and Django. Currently, I study process automation with Python.
-
+ Computer Engineering student at UEFS, where I was a Data Structures monitor for 2 years and a tutor for the mobile development course with Flutter and Django. Actually,studyng embbed systems at compnuclearUEFS and building functions to automate professional daily tasks.
+ 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mclara9593&theme=github_dark" />
 </p>
